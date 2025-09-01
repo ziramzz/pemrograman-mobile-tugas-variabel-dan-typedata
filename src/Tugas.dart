@@ -1,6 +1,6 @@
 void main() {
   // Data karyawan
-  String namaKaryawan = "Budi";
+  String namaKaryawan = "Ramzi";
   int jamKerja = 40;
   double upahPerJam = 50000.0;
   bool statusTetap = true; // true = tetap, false = kontrak
